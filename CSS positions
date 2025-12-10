@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title> CSS Positioning </title>
+    <style>
+        .relative {
+            position: relative;
+            width: 400px;
+            height: 1000px;
+            border: 2px solid black;
+            background: palevioletred;
+            top: 10%;
+            
+            
+        }
+        .absolute {
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            width: 200px;
+            height: 30px;
+            border: 2px solid black;
+            background:maroon;
+        }
+        .nav {
+            background-color:lightpink;
+            position:fixed;
+            width:300px;
+            margin-top: 0%;
+            
+        }
+            
+        
+        
+    </style>
+    </head>
+    
+<body>
+ 
+    <div class="relative">
+ <h1 class="nav">CSS Positions</h1>
+
+    <div class="absolute">
+        </div>
+    
+   
+ 
+</body>
+
+</html>
